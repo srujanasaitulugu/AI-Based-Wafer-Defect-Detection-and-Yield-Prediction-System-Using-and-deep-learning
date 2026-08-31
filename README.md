@@ -1,4 +1,11 @@
-# AI-Based-Wafer-Defect-Detection-and-Yield-Prediction-System-Using-and-deep-learning
+### 🚀 AI-Based Wafer Defect Detection and Yield Prediction
+
+Deep Learning and Machine Learning based semiconductor wafer defect classification and yield prediction system using PyTorch and XGBoost.
+
+**Tech:** Python | PyTorch | Deep Learning | XGBoost | Pandas | NumPy
+
+🔗 [View Project →](https://github.com/srujanasaitulugu/AI-Based-Wafer-Defect-Detection-and-Yield-Prediction-System-Using-deep-learning)# AI-Based-Wafer-Defect-Detection-and-Yield-Prediction-System-Using-and-deep-learning
+
 AI-Based Wafer Defect Detection and Yield Prediction System using Deep Learning and Machine Learning techniques with PyTorch and XGBoost for semiconductor manufacturing analysis
 # AI-Based Wafer Defect Detection and Yield Prediction System
 
